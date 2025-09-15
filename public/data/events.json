@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "title": "Events we made",
+  "subtitle": "A showcase of our most memorable events and celebrations",
+  "backgroundImage": "",
+  "headerTitle": "Events",
+  "showNavigation": true,
+  "selectorPadding": "mt-12",
+  "items": [
+    {
+      "title": "Villa Benedetta Wedding",
+      "description": "A spectacular three-day wedding celebration in the Italian countryside featuring 300 guests, live orchestra, and custom floral installations.",
+      "date": "September 2024",
+      "location": "Tuscany, Italy",
+      "category": "Wedding",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&h=600&q=80",
+      "client": "The Benedetti Family",
+      "guests": 300
+    }
+  ],
+  "navigationPadding": "mt-0"
+}
